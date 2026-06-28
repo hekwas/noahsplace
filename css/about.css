@@ -1,0 +1,190 @@
+/* ═══════════════════════════════════════════
+   Noah's Place — About / „Efectul Noah's Place"
+   ═══════════════════════════════════════════ */
+
+.about {
+  background: var(--bg-primary);
+  overflow: hidden;
+}
+
+.about__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+
+/* ── Left: Image with Parallax ── */
+.about__image-wrap {
+  position: relative;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  box-shadow: var(--shadow-medium);
+}
+
+.about__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  will-change: transform;
+}
+
+.about__image-frame {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: calc(var(--border-radius-lg) - 6px);
+  pointer-events: none;
+}
+
+.about__image-glow {
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 60px;
+  background: radial-gradient(ellipse, rgba(247, 214, 208, 0.35) 0%, transparent 70%);
+  pointer-events: none;
+  filter: blur(10px);
+}
+
+/* ── Right: Text Content ── */
+.about__content {
+  padding: var(--space-lg) 0;
+}
+
+.about__label {
+  text-transform: uppercase;
+  letter-spacing: var(--ls-caps);
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  color: var(--accent-gold);
+  margin-bottom: var(--space-sm);
+  display: block;
+}
+
+.about__title {
+  font-size: var(--fs-h2);
+  margin-bottom: var(--space-md);
+  line-height: 1.2;
+}
+
+.about__text {
+  color: var(--text-secondary);
+  margin-bottom: var(--space-lg);
+  line-height: var(--lh-body);
+  max-width: 480px;
+}
+
+.about__quote {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: var(--fs-h3);
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+  position: relative;
+  padding-left: var(--space-md);
+  line-height: 1.5;
+}
+
+.about__quote::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent-gold), var(--accent-rose));
+}
+
+/* ── Icons Row ── */
+.about__icons {
+  display: flex;
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.about__icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.about__icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--bg-warm);
+  border: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-gold);
+  transition: all var(--duration-normal) var(--ease-out);
+}
+
+.about__icon-circle svg {
+  width: 24px;
+  height: 24px;
+}
+
+.about__icon:nth-child(1) .about__icon-circle {
+  animation: icon-pulse 3s ease-in-out infinite;
+  animation-delay: 0s;
+}
+
+.about__icon:nth-child(2) .about__icon-circle {
+  animation: icon-pulse 3s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.about__icon:nth-child(3) .about__icon-circle {
+  animation: icon-pulse 3s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.about__icon-label {
+  font-size: var(--fs-caption);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-caps);
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .about__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .about__image-wrap {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .about__content {
+    text-align: center;
+  }
+
+  .about__text,
+  .about__quote {
+    max-width: none;
+  }
+
+  .about__quote {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .about__quote::before {
+    display: none;
+  }
+
+  .about__icons {
+    justify-content: center;
+  }
+}

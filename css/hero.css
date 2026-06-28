@@ -1,0 +1,202 @@
+/* ═══════════════════════════════════════════
+   Noah's Place — Hero Section
+   ═══════════════════════════════════════════ */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* ── Animated Gradient Background (video substitute) ── */
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      135deg,
+      var(--accent-blue) 0%,
+      var(--bg-warm) 25%,
+      var(--accent-rose) 50%,
+      var(--bg-blue-mist) 75%,
+      var(--accent-rose) 100%
+    );
+  background-size: 400% 400%;
+  animation: gradient-morph 12s ease infinite;
+  opacity: 0.55;
+}
+
+/* ── Soft Overlay ── */
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(253, 251, 247, 0.3) 0%,
+    rgba(253, 251, 247, 0.6) 100%
+  );
+}
+
+/* ── Decorative Halo ── */
+.hero__halo {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 55, 0.08);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: rotate-halo 40s linear infinite;
+  pointer-events: none;
+}
+
+.hero__halo::before {
+  content: '';
+  position: absolute;
+  width: 620px;
+  height: 620px;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 55, 0.05);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ── Content ── */
+.hero__content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 720px;
+  padding: 0 var(--space-lg);
+}
+
+.hero__tagline {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-caps);
+  font-size: var(--fs-caption);
+  font-weight: 500;
+  color: var(--accent-gold);
+  margin-bottom: var(--space-md);
+  padding: 0.4rem 1.2rem;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--border-radius-pill);
+  background: var(--glass-bg);
+  backdrop-filter: blur(8px);
+}
+
+.hero__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-display);
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.hero__title .word {
+  display: inline-block;
+  overflow: hidden;
+}
+
+.hero__title .word-inner {
+  display: inline-block;
+}
+
+.hero__subtitle {
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-xl);
+  font-weight: 300;
+}
+
+/* ── Hero CTA Button ── */
+.hero__cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.hero__cta-btn {
+  padding: 1.1rem 2.8rem;
+  border-radius: var(--border-radius-pill);
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-light));
+  color: var(--text-on-gold);
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: var(--ls-caps);
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-out);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hero__cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 40px rgba(212, 175, 55, 0.4);
+}
+
+/* ── Particle Canvas ── */
+.hero__particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* ── Scroll Indicator ── */
+.hero__scroll {
+  position: absolute;
+  bottom: var(--space-lg);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 2;
+  animation: gentle-float 2.5s ease-in-out infinite;
+}
+
+.hero__scroll-text {
+  font-size: var(--fs-caption);
+  text-transform: uppercase;
+  letter-spacing: var(--ls-caps);
+  color: var(--text-light);
+}
+
+.hero__scroll-line {
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(180deg, var(--accent-gold), transparent);
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 90vh;
+  }
+
+  .hero__halo {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero__halo::before {
+    width: 380px;
+    height: 380px;
+  }
+}

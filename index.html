@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noah's Place — Salon de Înfrumusețare Premium | Târgu Jiu</title>
+  <meta name="description" content="Noah's Place — salonul tău angelic de înfrumusețare din Târgu Jiu. Servicii premium de coafor, manichiură, cosmetică și machiaj într-o oază de liniște și răsfăț." />
+  <meta name="keywords" content="salon înfrumusețare, coafor Târgu Jiu, manichiură, cosmetică, machiaj, Noah's Place" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/header.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+  <link rel="stylesheet" href="css/reviews.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       HEADER — Floating Glassmorphism Nav
+       ═══════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">Noah's <span>Place</span></a>
+
+      <nav class="header__nav" id="nav">
+        <a href="#servicii" class="header__link">Servicii</a>
+        <a href="#portofoliu" class="header__link">Portofoliu</a>
+        <a href="#despre" class="header__link">Despre Noi</a>
+        <a href="#contact" class="header__link">Contact</a>
+        <a href="#contact" class="header__cta shimmer-wrap">Programare Online</a>
+      </nav>
+
+      <button class="header__burger" id="burger" aria-label="Meniu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════
+       HERO — Impact Vizual Primar
+       ═══════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__halo"></div>
+
+    <div class="hero__content gs-hidden">
+      <span class="hero__tagline">✦ Salon Premium Târgu Jiu ✦</span>
+      <h1 class="hero__title" id="hero-title">
+        Frumusețea ta, atinsă de îngeri.
+      </h1>
+      <p class="hero__subtitle">Bine ai venit la Noah's Place.</p>
+
+      <div class="hero__cta">
+        <button class="hero__cta-btn shimmer-wrap" id="hero-cta-btn">
+          Descoperă Răsfățul
+        </button>
+        <canvas class="hero__particles" id="particles-canvas"></canvas>
+      </div>
+    </div>
+
+    <div class="hero__scroll gs-hidden">
+      <span class="hero__scroll-text">Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SERVICII — Tratamente & Categorii
+       ═══════════════════════════════════════ -->
+  <section class="section services" id="servicii">
+    <div class="container">
+      <div class="services__header">
+        <span class="section__label">Tratamente & Servicii</span>
+        <h2 class="section__title">Răsfăț pentru fiecare simț</h2>
+        <hr class="divider-gold" style="margin: var(--space-md) auto;" />
+        <p class="section__subtitle" style="margin: 0 auto;">
+          Fiecare experiență la Noah's Place este gândită să te facă să te simți specială, de la prima clipă.
+        </p>
+      </div>
+
+      <div class="services__grid">
+        <!-- Card 1: Coafor -->
+        <div class="service-card gs-reveal">
+          <div class="service-card__img-wrap">
+            <img class="service-card__img" src="assets/images/service_coafor.png" alt="Servicii Coafor — Noah's Place" loading="lazy" />
+            <div class="service-card__img-overlay"></div>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Coafor</h3>
+            <p class="service-card__desc">Tuns, vopsit, coafuri de ocazie, tratamente de regenerare și styling profesional.</p>
+            <span class="service-card__cta">
+              Vezi prețuri
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Card 2: Manichiură / Pedichiură -->
+        <div class="service-card gs-reveal">
+          <div class="service-card__img-wrap">
+            <img class="service-card__img" src="assets/images/service_manichiura.png" alt="Manichiură și Pedichiură — Noah's Place" loading="lazy" />
+            <div class="service-card__img-overlay"></div>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Manichiură & Pedichiură</h3>
+            <p class="service-card__desc">Manichiură cu gel, semipermanentă, nail art și pedichiură SPA de lux.</p>
+            <span class="service-card__cta">
+              Vezi prețuri
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Card 3: Cosmetică -->
+        <div class="service-card gs-reveal">
+          <div class="service-card__img-wrap">
+            <img class="service-card__img" src="assets/images/service_cosmetica.png" alt="Cosmetică și Tratamente Faciale — Noah's Place" loading="lazy" />
+            <div class="service-card__img-overlay"></div>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Cosmetică</h3>
+            <p class="service-card__desc">Tratamente faciale, curățare ten, hidratare profundă, microneedling și peelinguri chimice.</p>
+            <span class="service-card__cta">
+              Vezi prețuri
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <!-- Card 4: Machiaj -->
+        <div class="service-card gs-reveal">
+          <div class="service-card__img-wrap">
+            <img class="service-card__img" src="assets/images/service_machiaj.png" alt="Machiaj Profesional — Noah's Place" loading="lazy" />
+            <div class="service-card__img-overlay"></div>
+          </div>
+          <div class="service-card__body">
+            <h3 class="service-card__title">Machiaj</h3>
+            <p class="service-card__desc">Machiaj de zi, de seară, bridal makeup, machiaj editorial și lecții personalizate.</p>
+            <span class="service-card__cta">
+              Vezi prețuri
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detailed Services Menu (Accordion) -->
+      <div class="services-menu">
+        <h3 class="services-menu__title">Lista Detaliată de Servicii</h3>
+        <p class="services-menu__subtitle">Descoperă toate tratamentele și alege-l pe cel perfect pentru tine.</p>
+
+        <div class="accordion" id="services-accordion">
+          
+          <!-- Category 1: Cosmetică & Proceduri Estetice -->
+          <div class="accordion__item">
+            <button class="accordion__header">
+              Cosmetică & Proceduri Estetice
+              <span class="accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="accordion__content">
+              <div class="menu-list">
+                
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Diagnosticarea tenului</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">150 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Efectuarea diagnosticării tenului este crucială pentru ca îngrijirea dvs. să poată fi personalizată. Oferă o perspectivă mai detaliată asupra nevoilor tenului (deshidratare, acnee, rozacee etc).</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 40m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Tratament cosmetic BioRePeel</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">380 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament în două faze cu efecte de mezoterapie și peeling chimic 2 în 1. Datorită combinației unice de aminoacizi și vitamine, funcționează în straturile inferioare ale pielii.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Booster de vitamine</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">450 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament cosmetic cu ser revitalizant de vitamine infuzat plus oxigenare prin carboxi terapie.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Tratament cosmetic zonă oculară</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">300 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament pentru tenul delicat din zona ochilor. Efect asupra ridurilor, edemelor și cearcănelor.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 40m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Tratament împotriva petelor pigmentare</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">380 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament cosmetic intensiv pentru uniformizarea culorii pielii și diminuarea hiperpigmentării.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Tratament anti-acnee</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">380 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Curățare și tratament specific pentru reducerea inflamațiilor și echilibrarea tenului problematic.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 2h</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Tratament pentru femeile însărcinate</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">340 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament blând ce oferă susținere și relaxare totală. Vă reîncarcă bateriile într-o perioadă specială.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Tratamente împotriva cuperozei</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">380 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Calmarea și reducerea vaselor de sânge vizibile. Utilizează produse cu ingrediente antiinflamatoare (Vitamina C, acid hialuronic).</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Tratament cosmetic glass skin</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">380 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Se concentrează pe hidratarea intensă, uniformizarea nuanței și obținerea unui luciu maxim. Perfect înainte de un eveniment.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Microneedling + Peeling</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">550 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament intensiv potrivit pentru ten problematic (riduri, textură neuniformă, semne postacneice). *Se face obligatoriu în urma tratamentului de curățare.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Curățare piele -->
+          <div class="accordion__item">
+            <button class="accordion__header">
+              Curățare Piele
+              <span class="accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="accordion__content">
+              <div class="menu-list">
+                
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Curățarea spatelui</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">460 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Potrivită pentru acnee sau pori inflamați. Include curățare cu spatulă cu ultrasunete, curățare manuală, ionizare și laser fotonic (opțional).</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Deep Clean (Curățare facială)</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">340 - 380 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Curățarea tenului încărcat cu impurități, în mai mulți pași, cu peeling. Costul se va stabili în urma analizei faciale.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Mezoterapie & Biorevitalizare -->
+          <div class="accordion__item">
+            <button class="accordion__header">
+              Mezoterapie & Biorevitalizare
+              <span class="accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="accordion__content">
+              <div class="menu-list">
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Microneedling</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">400 RON</span>
+                  </div>
+                  <p class="menu-item__desc">O metodă care utilizează ace pentru a contribui la producția de colagen, elastină și la creșterea celulelor sănătoase.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Biomicroneedling</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">400 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Masarea unei soluții biologice din bureți de apă dulce (mii de micro-ace). Declansează regenerarea celulară în profunzime.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Microneedling Exosomi (Premium)</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">500 - 900 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament premium ce regenerează pielea profund, potrivit pentru orice tip de ten. Se aplică pe față, gât și decolteu.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Pedichiură Femei & Bărbați -->
+          <div class="accordion__item">
+            <button class="accordion__header">
+              Pedichiură Medicală & Estetică
+              <span class="accordion__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="accordion__content">
+              <div class="menu-list">
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Corector unghie</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">150 - 250 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Îndreptarea unghiilor crescute cu ajutorul unor cleme de plastic, metalice sau combinate.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Pedichiură KART</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">150 - 180 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament special ce contribuie la regenerarea celulelor cutanate.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Pedichiură – tratament antifungic</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">80 - 150 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament focusat pe combaterea și prevenția afecțiunilor fungice.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 45m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Pedichiură uscată fără ojă</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">150 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Tratament uscat pentru picioare cu ajutorul unui dispozitiv profesional de înaltă precizie.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Pedichiură medicală femei / bărbați</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">80 - 150 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Îngrijire cuprinzătoare pentru îmbunătățirea sănătății picioarelor.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Tratament unghie încarnată (tamponadă)</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">80 - 150 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Se introduce ușor o tamponadă impregnată cu soluție dezinfectantă în zona unghiei încarnate.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 30m - 1h</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Îndepărtare bătături / hiperkeratoză</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">80 - 150 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Îndepărtarea calusurilor și a pielii aspre de pe picioare, lăsând tălpile fine.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+                
+                <div class="menu-item">
+                  <div class="menu-item__header">
+                    <h4 class="menu-item__name">Igienizare unghii + tălpi</h4>
+                    <div class="menu-item__dots"></div>
+                    <span class="menu-item__price">100 - 250 RON</span>
+                  </div>
+                  <p class="menu-item__desc">Procedură de igienizare profundă și revitalizare pentru unghii și tălpi.</p>
+                  <div class="menu-item__meta">
+                    <span class="menu-item__duration">⏱ 1h - 1h 30m</span>
+                    <a href="#contact" class="menu-item__book">Rezervați</a>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       DESPRE NOI — Efectul Noah's Place
+       ═══════════════════════════════════════ -->
+  <section class="section about" id="despre">
+    <div class="container">
+      <div class="about__inner">
+
+        <!-- Left: Parallax Image -->
+        <div class="about__image-wrap gs-reveal">
+          <img class="about__image" id="about-parallax-img" src="assets/images/about_client.png" alt="Clientă fericită — Noah's Place" loading="lazy" />
+          <div class="about__image-frame"></div>
+          <div class="about__image-glow"></div>
+        </div>
+
+        <!-- Right: Text Content -->
+        <div class="about__content gs-reveal">
+          <span class="about__label">Despre Noi</span>
+          <h2 class="about__title">Efectul Noah's Place</h2>
+          <hr class="divider-gold" />
+
+          <blockquote class="about__quote">
+            „La Noah's Place nu oferim doar servicii, ci creăm o oază de liniște unde meriți să fii răsfățată."
+          </blockquote>
+
+          <p class="about__text">
+            Echipa noastră pune suflet în fiecare detaliu. De la atmosfera caldă și primitoare, 
+            la produsele premium pe care le folosim — totul este ales cu grijă pentru ca tu să 
+            te simți ca un înger. Viziunea Ralucăi și pasiunea echipei transformă fiecare vizită 
+            într-o experiență de neuitat.
+          </p>
+
+          <!-- 3 Gold Icons -->
+          <div class="about__icons">
+            <div class="about__icon">
+              <div class="about__icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 2C12 2 4 7 4 13C4 17.4 7.6 21 12 21C16.4 21 20 17.4 20 13C20 7 12 2 12 2Z" />
+                  <path d="M12 21V11" />
+                  <path d="M8 15C8 15 10 13 12 11" />
+                  <path d="M16 15C16 15 14 13 12 11" />
+                </svg>
+              </div>
+              <span class="about__icon-label">Grație</span>
+            </div>
+
+            <div class="about__icon">
+              <div class="about__icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" />
+                  <path d="M12 8V13" />
+                  <circle cx="12" cy="16" r="0.5" fill="currentColor" />
+                </svg>
+              </div>
+              <span class="about__icon-label">Puritate</span>
+            </div>
+
+            <div class="about__icon">
+              <div class="about__icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="9" />
+                  <circle cx="12" cy="12" r="5" />
+                  <circle cx="12" cy="12" r="1" fill="currentColor" />
+                  <path d="M12 3V7" />
+                  <path d="M21 12H17" />
+                  <path d="M12 21V17" />
+                  <path d="M3 12H7" />
+                </svg>
+              </div>
+              <span class="about__icon-label">Eleganță</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       PORTOFOLIU — Grid Asimetric
+       ═══════════════════════════════════════ -->
+  <section class="section portfolio" id="portofoliu">
+    <div class="container">
+      <div class="portfolio__header">
+        <span class="section__label">Portofoliu</span>
+        <h2 class="section__title">Lucrările noastre vorbesc</h2>
+        <hr class="divider-gold" style="margin: var(--space-md) auto;" />
+      </div>
+
+      <div class="portfolio__grid">
+        <div class="portfolio__item gs-reveal" data-magnetic>
+          <img src="assets/images/portfolio_1.png" alt="Coafură de mireasă elegantă" loading="lazy" />
+          <div class="portfolio__item-overlay">
+            <span class="portfolio__item-label">Coafură Mireasă</span>
+          </div>
+        </div>
+        <div class="portfolio__item gs-reveal" data-magnetic>
+          <img src="assets/images/portfolio_2.png" alt="Manichiură gel roz" loading="lazy" />
+          <div class="portfolio__item-overlay">
+            <span class="portfolio__item-label">Manichiură Gel</span>
+          </div>
+        </div>
+        <div class="portfolio__item gs-reveal" data-magnetic>
+          <img src="assets/images/portfolio_3.png" alt="Machiaj de seară glamour" loading="lazy" />
+          <div class="portfolio__item-overlay">
+            <span class="portfolio__item-label">Machiaj Glamour</span>
+          </div>
+        </div>
+        <div class="portfolio__item gs-reveal" data-magnetic>
+          <img src="assets/images/portfolio_4.png" alt="Păr ondulat natural" loading="lazy" />
+          <div class="portfolio__item-overlay">
+            <span class="portfolio__item-label">Styling Ondulat</span>
+          </div>
+        </div>
+        <div class="portfolio__item gs-reveal" data-magnetic>
+          <img src="assets/images/portfolio_5.png" alt="Pedichiură de lux spa" loading="lazy" />
+          <div class="portfolio__item-overlay">
+            <span class="portfolio__item-label">Pedichiură Spa</span>
+          </div>
+        </div>
+        <div class="portfolio__item gs-reveal" data-magnetic>
+          <img src="assets/images/portfolio_6.png" alt="Machiaj natural bridal glow" loading="lazy" />
+          <div class="portfolio__item-overlay">
+            <span class="portfolio__item-label">Bridal Glow</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       RECENZII — Carousel Infinit
+       ═══════════════════════════════════════ -->
+  <section class="section reviews" id="recenzii">
+    <div class="container">
+      <div class="reviews__header">
+        <span class="section__label">Ce spun clientele</span>
+        <h2 class="section__title">Recenzii din suflet</h2>
+        <hr class="divider-gold" style="margin: var(--space-md) auto;" />
+      </div>
+    </div>
+
+    <div class="reviews__track-wrap">
+      <div class="reviews__track" id="reviews-track">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Cea mai relaxantă experiență din Târgu Jiu! Recomand cu drag echipa și atmosfera perfectă.</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">AM</div>
+            <div>
+              <div class="review-card__name">Andreea M.</div>
+              <div class="review-card__meta">Clientă fidelă</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--1"></div>
+          <div class="review-card__dot review-card__dot--2"></div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Am ieșit de la salon simțindu-mă ca o regină. Raluca și echipa sunt niște artiste adevărate!</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">EP</div>
+            <div>
+              <div class="review-card__name">Elena P.</div>
+              <div class="review-card__meta">Machiaj de mireasă</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--1"></div>
+          <div class="review-card__dot review-card__dot--3"></div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Locul perfect pentru o zi de răsfăț. Produse de calitate, atmosferă divine și rezultate impecabile.</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">MC</div>
+            <div>
+              <div class="review-card__name">Maria C.</div>
+              <div class="review-card__meta">Tratament facial</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--2"></div>
+          <div class="review-card__dot review-card__dot--3"></div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Nu credeam că pot găsi un salon atât de frumos în Târgu Jiu. Manichiura a rezistat 3 săptămâni fără nicio problemă!</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">ID</div>
+            <div>
+              <div class="review-card__name">Ioana D.</div>
+              <div class="review-card__meta">Manichiură gel</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--1"></div>
+          <div class="review-card__dot review-card__dot--2"></div>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Am venit pentru un tuns simplu și am plecat cu o transformare completă. Mulțumesc, Noah's Place!</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">DV</div>
+            <div>
+              <div class="review-card__name">Diana V.</div>
+              <div class="review-card__meta">Coafor & Styling</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--1"></div>
+          <div class="review-card__dot review-card__dot--3"></div>
+        </div>
+
+        <!-- Review 6 -->
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Atmosfera eterică și atenția la detalii m-au cucerit. Este unicul loc unde mă simt cu adevărat răsfățată.</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">CR</div>
+            <div>
+              <div class="review-card__name">Cristina R.</div>
+              <div class="review-card__meta">Cosmetică</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--2"></div>
+          <div class="review-card__dot review-card__dot--3"></div>
+        </div>
+
+        <!-- Duplicate set for seamless infinite scroll -->
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Cea mai relaxantă experiență din Târgu Jiu! Recomand cu drag echipa și atmosfera perfectă.</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">AM</div>
+            <div>
+              <div class="review-card__name">Andreea M.</div>
+              <div class="review-card__meta">Clientă fidelă</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--1"></div>
+          <div class="review-card__dot review-card__dot--2"></div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Am ieșit de la salon simțindu-mă ca o regină. Raluca și echipa sunt niște artiste adevărate!</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">EP</div>
+            <div>
+              <div class="review-card__name">Elena P.</div>
+              <div class="review-card__meta">Machiaj de mireasă</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--1"></div>
+          <div class="review-card__dot review-card__dot--3"></div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Locul perfect pentru o zi de răsfăț. Produse de calitate, atmosferă divine și rezultate impecabile.</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">MC</div>
+            <div>
+              <div class="review-card__name">Maria C.</div>
+              <div class="review-card__meta">Tratament facial</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--2"></div>
+          <div class="review-card__dot review-card__dot--3"></div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Nu credeam că pot găsi un salon atât de frumos în Târgu Jiu. Manichiura a rezistat 3 săptămâni fără nicio problemă!</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">ID</div>
+            <div>
+              <div class="review-card__name">Ioana D.</div>
+              <div class="review-card__meta">Manichiură gel</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--1"></div>
+          <div class="review-card__dot review-card__dot--2"></div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Am venit pentru un tuns simplu și am plecat cu o transformare completă. Mulțumesc, Noah's Place!</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">DV</div>
+            <div>
+              <div class="review-card__name">Diana V.</div>
+              <div class="review-card__meta">Coafor & Styling</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--1"></div>
+          <div class="review-card__dot review-card__dot--3"></div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__stars">
+            <span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span><span class="review-card__star">★</span>
+          </div>
+          <p class="review-card__text">Atmosfera eterică și atenția la detalii m-au cucerit. Este unicul loc unde mă simt cu adevărat răsfățată.</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">CR</div>
+            <div>
+              <div class="review-card__name">Cristina R.</div>
+              <div class="review-card__meta">Cosmetică</div>
+            </div>
+          </div>
+          <div class="review-card__dot review-card__dot--2"></div>
+          <div class="review-card__dot review-card__dot--3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER — CTA Final + Contact
+       ═══════════════════════════════════════ -->
+  <footer class="section footer" id="contact">
+    <div class="container">
+      <!-- CTA Section -->
+      <div class="footer__cta">
+        <span class="section__label">Programează-te acum</span>
+        <h2 class="footer__cta-title">Ești gata pentru răsfăț?</h2>
+        <p class="footer__cta-subtitle">
+          Rezervă-ți locul și lasă-ne pe noi să avem grijă de tine. Un singur click te desparte de momentul tău angelic.
+        </p>
+        <div class="footer__cta-buttons">
+          <a href="https://wa.me/40700000000" class="footer__cta-whatsapp shimmer-wrap" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+          <a href="tel:+40700000000" class="btn btn--gold shimmer-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Sună acum
+          </a>
+        </div>
+      </div>
+
+      <!-- Gold Divider -->
+      <div class="footer__divider" id="footer-divider">
+        <svg viewBox="0 0 1200 2" preserveAspectRatio="none">
+          <line class="footer__divider-line" x1="0" y1="1" x2="1200" y2="1" />
+        </svg>
+      </div>
+
+      <!-- Info Grid -->
+      <div class="footer__info">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Program</h4>
+          <p>Luni – Vineri: 09:00 – 20:00</p>
+          <p>Sâmbătă: 10:00 – 18:00</p>
+          <p>Duminică: Închis</p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Adresă</h4>
+          <p>Str. Victoriei, Nr. 42</p>
+          <p>Târgu Jiu, Gorj</p>
+          <p><a href="tel:+40700000000">+40 700 000 000</a></p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Social Media</h4>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="TikTok" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer__copyright">
+      <div class="container">
+        © 2024 <span>Noah's Place</span> — Toate drepturile rezervate. Creat cu ✦ în Târgu Jiu.
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════
+       LIGHTBOX
+       ═══════════════════════════════════════ -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <button class="lightbox__close" id="lightbox-close" aria-label="Închide">✕</button>
+    <div class="lightbox__content">
+      <img id="lightbox-img" src="" alt="Portofoliu Noah's Place" />
+    </div>
+  </div>
+
+
+  <!-- Scripts -->
+  <script src="js/header.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/magnetic.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

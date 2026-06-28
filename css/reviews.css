@@ -1,0 +1,153 @@
+/* ═══════════════════════════════════════════
+   Noah's Place — Reviews Carousel
+   ═══════════════════════════════════════════ */
+
+.reviews {
+  background: var(--bg-primary);
+  overflow: hidden;
+  position: relative;
+}
+
+.reviews__header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+/* ── Carousel Track ── */
+.reviews__track-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+}
+
+.reviews__track {
+  display: flex;
+  gap: var(--space-md);
+  width: max-content;
+  animation: carousel-scroll 45s linear infinite;
+}
+
+.reviews__track:hover {
+  animation-play-state: paused;
+}
+
+/* ── Review Card (Cloud / Norișor) ── */
+.review-card {
+  flex-shrink: 0;
+  width: 340px;
+  padding: var(--space-lg) var(--space-md);
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--border-radius-lg);
+  position: relative;
+  transition: all var(--duration-normal) var(--ease-smooth);
+}
+
+.review-card:hover {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow-glow-gold);
+  transform: translateY(-4px);
+}
+
+/* ── Stars ── */
+.review-card__stars {
+  display: flex;
+  gap: 3px;
+  margin-bottom: var(--space-sm);
+}
+
+.review-card__star {
+  color: var(--accent-gold);
+  font-size: 0.9rem;
+}
+
+/* ── Quote Text ── */
+.review-card__text {
+  font-size: var(--fs-body);
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: var(--space-md);
+  font-style: italic;
+  position: relative;
+}
+
+.review-card__text::before {
+  content: '„';
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--accent-gold-light);
+  position: absolute;
+  top: -12px;
+  left: -4px;
+  line-height: 1;
+  opacity: 0.4;
+}
+
+/* ── Author ── */
+.review-card__author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.review-card__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-rose), var(--accent-blue));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.review-card__name {
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.review-card__meta {
+  font-size: var(--fs-caption);
+  color: var(--text-light);
+}
+
+/* ── Decorative Dots ── */
+.review-card__dot {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-gold-light);
+  opacity: 0.3;
+}
+
+.review-card__dot--1 { top: 16px; right: 20px; }
+.review-card__dot--2 { bottom: 20px; right: 40px; }
+.review-card__dot--3 { top: 40px; right: 50px; }
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .review-card {
+    width: 290px;
+    padding: var(--space-md);
+  }
+}
